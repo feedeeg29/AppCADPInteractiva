@@ -5,7 +5,7 @@ Página de estudio para **Conceptos de Algoritmos, Datos y Programas** (Facultad
 - Teoría resumida de las 8 prácticas.
 - 55 preguntas de autoevaluación con explicación, más un quiz mezclado.
 - La guía completa: los 137 ejercicios de las prácticas 1 a 7 (incluidos los adicionales), con pista y solución en Pascal. Cada solución es un programa completo, probado con Free Pascal, que se puede correr en el compilador.
-- 13 parciales resueltos (segundas fechas y redictados de 2018 a 2025) en `/parciales`, con la misma lógica de pista, solución y "Probar".
+- 14 parciales resueltos (segundas fechas y redictados de 2018 a 2026) en `/parciales`, con la misma lógica de pista, solución y "Probar".
 - Simuladores paso a paso de vectores, punteros, listas y pruebas de escritorio.
 - Un compilador de Pascal en el navegador (`/compilador`), con entrada interactiva por consola y errores en español.
 

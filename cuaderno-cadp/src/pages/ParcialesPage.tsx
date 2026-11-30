@@ -15,7 +15,7 @@ export function ParcialesPage() {
   return (
     <>
       <section className="hero">
-        <div className="eyebrow">Segundas fechas y redictados · 2018 a 2025</div>
+        <div className="eyebrow">Segundas fechas y redictados · 2018 a 2026</div>
         <h1>Parciales resueltos</h1>
         <p className="lead">Enunciados de parciales anteriores con pista y una solución completa que podés correr en el compilador. Tomalos como simulacro: poné un reloj y resolvé en papel antes de mirar.</p>
       </section>
