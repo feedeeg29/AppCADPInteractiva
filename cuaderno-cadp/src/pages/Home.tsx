@@ -17,7 +17,7 @@ begin
 end.`;
 
 const SIMS = [
-  { to: "/parciales", t: "Parciales resueltos", d: "Segundas fechas y redictados de 2018 a 2026, con pista y solución para correr." },
+  { to: "/parciales", t: "Parciales resueltos", d: "10 parciales de práctica y los reales de 2018 a 2026, con pista y solución para correr." },
   { to: "/compilador", t: "Compilador Pascal", d: "Escribí y ejecutá tus programas, con entrada por consola y errores en español." },
   { to: "/vectores/simulador", t: "Vectores", d: "Insertar, eliminar y buscar con corrimientos paso a paso." },
   { to: "/punteros/simulador", t: "Punteros", d: "new, dispose, nil y los errores clásicos de memoria." },

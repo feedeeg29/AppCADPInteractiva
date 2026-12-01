@@ -15,9 +15,9 @@ export function ParcialesPage() {
   return (
     <>
       <section className="hero">
-        <div className="eyebrow">Segundas fechas y redictados · 2018 a 2026</div>
+        <div className="eyebrow">10 de práctica · Segundas fechas y redictados de 2018 a 2026</div>
         <h1>Parciales resueltos</h1>
-        <p className="lead">Enunciados de parciales anteriores con pista y una solución completa que podés correr en el compilador. Tomalos como simulacro: poné un reloj y resolvé en papel antes de mirar.</p>
+        <p className="lead">Arriba tenés 10 parciales de práctica armados con la misma lógica que los de la cátedra, y abajo los parciales reales de fechas anteriores. Todos tienen pista y una solución completa que podés correr en el compilador. Tomalos como simulacro: poné un reloj y resolvé en papel antes de mirar.</p>
       </section>
       <details className="parc-tips">
         <summary>Cómo encarar un parcial</summary>

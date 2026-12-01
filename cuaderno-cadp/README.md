@@ -5,7 +5,7 @@ Página de estudio para **Conceptos de Algoritmos, Datos y Programas** (Facultad
 - Teoría resumida de las 8 prácticas.
 - 55 preguntas de autoevaluación con explicación, más un quiz mezclado.
 - La guía completa: los 137 ejercicios de las prácticas 1 a 7 (incluidos los adicionales), con pista y solución en Pascal. Cada solución es un programa completo, probado con Free Pascal, que se puede correr en el compilador.
-- 14 parciales resueltos (segundas fechas y redictados de 2018 a 2026) en `/parciales`, con la misma lógica de pista, solución y "Probar".
+- 24 parciales resueltos en `/parciales`: 10 de práctica, inventados con la misma lógica que los de la cátedra, y 14 reales (segundas fechas y redictados de 2018 a 2026), con la misma lógica de pista, solución y "Probar".
 - Simuladores paso a paso de vectores, punteros, listas y pruebas de escritorio.
 - Un compilador de Pascal en el navegador (`/compilador`), con entrada interactiva por consola y errores en español.
 
@@ -73,7 +73,7 @@ src/
     types.ts           Tipos del contenido (Tema, Pregunta, Ejercicio…)
     temas/*.ts         Un archivo por tema: teoría y quiz (los ejercicios vienen de guia/)
     guia/*.ts          Los ejercicios de cada práctica, en orden, con pista, solución y datos de prueba
-                       (parciales1.ts y parciales2.ts tienen los parciales; se juntan en data/parciales.ts)
+                       (simulacros*.ts y parciales*.ts tienen los parciales; se juntan en data/parciales.ts)
   components/          Layout, bloque de código, quiz, ejercicios, reproductor
   sims/                Simuladores: lógica pura (*Ops.ts, *Model.ts, traces.ts) y vistas (*.tsx)
   pages/               Inicio, página de tema y quiz mezclado
